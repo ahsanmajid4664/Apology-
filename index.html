@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sorry & Get Well Soon Ayesha! 🤧🤍</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://googleapis.com" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Floating Background Emojis -->
+  <div id="emoji-bg"></div>
+
+  <!-- Stage 1: Animated 3D Envelope -->
+  <div class="envelope-stage" id="envelope-stage">
+    <div class="envelope-wrapper" onclick="openLetter()">
+      <div class="envelope">
+        <div class="flap"></div>
+        <div class="letter-preview">For Ayesha 💌🤧</div>
+      </div>
+    </div>
+    <p class="tap-hint">👆 Envelope par tap karo Ayesha! (Special Delivery 😁)</p>
+  </div>
+
+  <!-- Stage 2: Full Responsive Letter Card -->
+  <main class="letter-wrapper hidden" id="letter-stage">
+    <div class="letter-card">
+      <div class="top-badge">🚨 Official Bestie Peace Treaty 🚨</div>
+      <h1 class="main-title">Hey Ayesha! 😁</h1>
+
+      <!-- English First Line -->
+      <div class="english-box">
+        "I am really sorry for whatever I did, please forgive me."
+      </div>
+
+      <!-- 2 Funny Points -->
+      <div class="funny-points">
+        <div class="point-card slide-1">
+          <span class="point-num">1</span>
+          <p>Yaar ab itna bhi gussa mat karo, tumhara gussa dekh kar toh mere phone ki battery bhi jaldi drain hone lagti hai! Maaf kar do na bestie 🤧😂</p>
+        </div>
+
+        <div class="point-card slide-2">
+          <span class="point-num">2</span>
+          <p>Chalo jaldi se maaf kar do, isi khushi mein ab koi masti nahi <strong>(sirf 2 days ke liye 😝😁)</strong>! Uske baad phir wahi purani full-time masti shuru! 😂</p>
+        </div>
+      </div>
+
+      <!-- Highlighted Animated Dua Section for Fever -->
+      <div class="dua-highlight-box">
+        <div class="dua-header">✨ Special Dua For Your Health ✨</div>
+        <p class="dua-text">
+          "Allah paak tumhein jald az jald mukammal sehat aur tandrusti ata farmaye, tumhara fever bilkul khatam ho jaye aur tum phir se pehle ki tarah hasti muskurati raho!"
+        </p>
+        <button class="ameen-btn" id="ameen-btn" onclick="sayAmeen()">
+          Ameen 🤍
+        </button>
+        <p class="ameen-reply hidden" id="ameen-reply">Summa Ameen! Jaldi theek ho jao bestie! 🤍🥳</p>
+      </div>
+
+      <!-- Signature -->
+      <div class="signature">
+        You're best friend,<br>
+        <span class="author-name">Ahsan 😁✨</span>
+      </div>
+
+      <!-- Interactive Forgive Buttons -->
+      <div class="action-area" id="action-area">
+        <button class="btn yes-btn" id="yes-btn" onclick="forgiveMe()">Maaf Kiya! 😂😁</button>
+        <button class="btn no-btn" id="no-btn" onclick="handleNoClick()">Nahi Karungi 🤧</button>
+      </div>
+
+      <p class="counter-text" id="counter-text"></p>
+
+      <!-- Final Celebration Box -->
+      <div class="celebration hidden" id="celebration">
+        <h2>YAYYY! Sulah Ho Gayi! 😂🥳</h2>
+        <p>Mujhe pata tha meri best friend maan jayegi! Ab jaldi se rest karo aur dawai time par lena! 🤍😁</p>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
